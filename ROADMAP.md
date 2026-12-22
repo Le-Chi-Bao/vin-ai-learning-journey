@@ -4,7 +4,7 @@
 
 ## 1. Đại số tuyến tính
 
-- [ ] Vectơ, các phép toán cơ bản và chuẩn Euclid
+- [x] Vectơ, các phép toán cơ bản và chuẩn Euclid
 - [ ] Tích vô hướng, góc, trực giao và phép chiếu
 - [ ] Ma trận, phép nhân ma trận và biến đổi tuyến tính
 - [ ] Hệ phương trình tuyến tính, hạng và ma trận nghịch đảo
