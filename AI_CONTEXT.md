@@ -31,9 +31,10 @@
 
 ### Trạng thái hiện tại
 - Chuyên đề: Đại số tuyến tính.
-- Bài học: Vectơ.
-- Đã tiếp xúc với giá trị riêng, vectơ riêng, định thức và trace.
-- Chưa kiểm tra mức độ thành thạo.
+- Bài 01 Vectơ và chuẩn Euclid: đã hoàn thành ở mức kiến thức cơ bản (Mini Quiz 8/8, Concept Check 2,5/3; đã khắc phục lỗi thiếu nghiệm âm).
+- Bài 02 Tích vô hướng, góc, trực giao và phép chiếu: đang học; đã giảng công thức đại số và ý nghĩa hình học của tích vô hướng, chưa nộp Mini Quiz 02A.
+- Giá trị riêng, vectơ riêng, định thức và trace mới được giới thiệu, chưa đánh giá thành thạo.
+- Xem PROGRESS.md để tiếp nối trạng thái chi tiết.
 
 ### Quy tắc tiếp nối
 1. Đọc AI_CONTEXT.md.
